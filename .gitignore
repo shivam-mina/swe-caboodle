@@ -1,0 +1,5 @@
+.DS_Store
+swe-prep/java-solutions/target/
+*.class
+.idea/
+*.iml

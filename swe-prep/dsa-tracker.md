@@ -1,0 +1,111 @@
+# Java DSA Tracker (75 Core Problems)
+
+**Cadence (Starting Jan 18, 2027):** Mon / Wed / Thu evenings (25–30 min).  
+**Status Flow:** `Todo` → `Attempted` → `Recode Due` (+2 days) → `Mastered`
+
+## 1. Arrays & Hashing (9)
+| # | Problem | Difficulty | Status | Recode-B Date | Notes |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| 1 | Contains Duplicate | Easy | Todo | — | |
+| 2 | Valid Anagram | Easy | Todo | — | |
+| 3 | Two Sum | Easy | Todo | — | |
+| 4 | Group Anagrams | Medium | Todo | — | |
+| 5 | Top K Frequent Elements | Medium | Todo | — | |
+| 6 | Encode and Decode Strings | Medium | Todo | — | |
+| 7 | Product of Array Except Self | Medium | Todo | — | |
+| 8 | Valid Sudoku | Medium | Todo | — | |
+| 9 | Longest Consecutive Sequence | Medium | Todo | — | |
+
+## 2. Two Pointers & Sliding Window (9)
+| # | Problem | Difficulty | Status | Recode-B Date | Notes |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| 10 | Valid Palindrome | Easy | Todo | — | |
+| 11 | Two Sum II | Medium | Todo | — | |
+| 12 | 3Sum | Medium | Todo | — | |
+| 13 | Container With Most Water | Medium | Todo | — | |
+| 14 | Best Time to Buy and Sell Stock | Easy | Todo | — | |
+| 15 | Longest Substring Without Repeating Characters | Medium | Todo | — | |
+| 16 | Longest Repeating Character Replacement | Medium | Todo | — | |
+| 17 | Permutation in String | Medium | Todo | — | |
+| 18 | Minimum Window Substring | Hard | Todo | — | |
+
+## 3. Stack & Binary Search (10)
+| # | Problem | Difficulty | Status | Recode-B Date | Notes |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| 19 | Valid Parentheses | Easy | Todo | — | Use `ArrayDeque` |
+| 20 | Min Stack | Medium | Todo | — | |
+| 21 | Evaluate Reverse Polish Notation | Medium | Todo | — | |
+| 22 | Daily Temperatures | Medium | Todo | — | Monotonic stack |
+| 23 | Car Fleet | Medium | Todo | — | |
+| 24 | Binary Search | Easy | Todo | — | |
+| 25 | Search a 2D Matrix | Medium | Todo | — | |
+| 26 | Koko Eating Bananas | Medium | Todo | — | |
+| 27 | Find Minimum in Rotated Sorted Array | Medium | Todo | — | |
+| 28 | Search in Rotated Sorted Array | Medium | Todo | — | |
+
+## 4. Linked List (8)
+| # | Problem | Difficulty | Status | Recode-B Date | Notes |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| 29 | Reverse Linked List | Easy | Todo | — | |
+| 30 | Merge Two Sorted Lists | Easy | Todo | — | |
+| 31 | Linked List Cycle | Easy | Todo | — | |
+| 32 | Reorder List | Medium | Todo | — | |
+| 33 | Remove Nth Node From End of List | Medium | Todo | — | |
+| 34 | Copy List with Random Pointer | Medium | Todo | — | |
+| 35 | Add Two Numbers | Medium | Todo | — | |
+| 36 | LRU Cache | Medium | Todo | — | High-frequency backend classic |
+
+## 5. Trees & Tries (14)
+| # | Problem | Difficulty | Status | Recode-B Date | Notes |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| 37 | Invert Binary Tree | Easy | Todo | — | |
+| 38 | Maximum Depth of Binary Tree | Easy | Todo | — | |
+| 39 | Diameter of Binary Tree | Easy | Todo | — | |
+| 40 | Balanced Binary Tree | Easy | Todo | — | |
+| 41 | Same Tree | Easy | Todo | — | |
+| 42 | Subtree of Another Tree | Easy | Todo | — | |
+| 43 | Lowest Common Ancestor of a BST | Medium | Todo | — | |
+| 44 | Binary Tree Level Order Traversal | Medium | Todo | — | |
+| 45 | Binary Tree Right Side View | Medium | Todo | — | |
+| 46 | Validate Binary Search Tree | Medium | Todo | — | |
+| 47 | Kth Smallest Element in a BST | Medium | Todo | — | |
+| 48 | Construct Binary Tree from Preorder & Inorder | Medium | Todo | — | |
+| 49 | Implement Trie (Prefix Tree) | Medium | Todo | — | |
+| 50 | Design Add and Search Words Data Structure | Medium | Todo | — | |
+
+## 6. Heaps / Priority Queue (6)
+| # | Problem | Difficulty | Status | Recode-B Date | Notes |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| 51 | Kth Largest Element in a Stream | Easy | Todo | — | |
+| 52 | Last Stone Weight | Easy | Todo | — | |
+| 53 | K Closest Points to Origin | Medium | Todo | — | |
+| 54 | Kth Largest Element in an Array | Medium | Todo | — | |
+| 55 | Task Scheduler | Medium | Todo | — | |
+| 56 | Find Median from Data Stream | Hard | Todo | — | |
+
+## 7. Graphs (11)
+| # | Problem | Difficulty | Status | Recode-B Date | Notes |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| 57 | Number of Islands | Medium | Todo | — | |
+| 58 | Max Area of Island | Medium | Todo | — | |
+| 59 | Clone Graph | Medium | Todo | — | |
+| 60 | Pacific Atlantic Water Flow | Medium | Todo | — | |
+| 61 | Surrounded Regions | Medium | Todo | — | |
+| 62 | Rotting Oranges | Medium | Todo | — | |
+| 63 | Course Schedule | Medium | Todo | — | Topological sort |
+| 64 | Course Schedule II | Medium | Todo | — | |
+| 65 | Redundant Connection | Medium | Todo | — | Union-Find |
+| 66 | Network Delay Time | Medium | Todo | — | Dijkstra |
+| 67 | Cheapest Flights Within K Stops | Medium | Todo | — | |
+
+## 8. Intervals, Greedy & Core DP (8)
+| # | Problem | Difficulty | Status | Recode-B Date | Notes |
+| :---: | :--- | :---: | :---: | :---: | :--- |
+| 68 | Insert Interval | Medium | Todo | — | |
+| 69 | Merge Intervals | Medium | Todo | — | |
+| 70 | Non-overlapping Intervals | Medium | Todo | — | |
+| 71 | Jump Game | Medium | Todo | — | |
+| 72 | Climbing Stairs | Easy | Todo | — | |
+| 73 | House Robber | Medium | Todo | — | |
+| 74 | Coin Change | Medium | Todo | — | |
+| 75 | Word Break | Medium | Todo | — | |

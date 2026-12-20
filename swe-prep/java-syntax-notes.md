@@ -1,0 +1,12 @@
+# Java Syntax & Idiom Cheat Sheet (From Live Practice)
+
+Skim this for 60 seconds before each Mon/Wed/Thu DSA session.
+
+| Gotcha | What I Wrote | Correct Java |
+| :--- | :--- | :--- |
+| **Generics with primitives** | `HashSet<char>` | `Set<Character>` / `List<Integer>` (always use wrapper types) |
+| **Set vs. Map lookup** | `set.containsKey(x)` | `Set`: `.contains(x)` / `.remove(x)` · `Map`: `.containsKey(k)` / `.get(k)` |
+| **Map list append** | `if (!map.containsKey(k)) ...` | `map.computeIfAbsent(k, key -> new ArrayList<>()).add(val);` |
+| **Map values to List** | `map.forEach((k, v) -> ans.add(v))` | `return new ArrayList<>(map.values());` |
+| **Math functions** | `max(a, b)` | `Math.max(a, b)` / `Math.min(a, b)` |
+| **String vs. Array length** | `s.length` | `s.length()` / `s.isEmpty()` · Array: `arr.length` |

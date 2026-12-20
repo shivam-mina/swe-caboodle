@@ -24,7 +24,7 @@
 | 12 | 3Sum | Medium | Todo | — | |
 | 13 | Container With Most Water | Medium | Todo | — | |
 | 14 | Best Time to Buy and Sell Stock | Easy | Todo | — | |
-| 15 | Longest Substring Without Repeating Characters | Medium | Todo | — | |
+| 15 | Longest Substring Without Repeating Characters | Medium | Recode Due | 2026-12-22 | Session A accepted (`O(N)`); clean up `i <= j` / single-loop `j` in Recode-B |
 | 16 | Longest Repeating Character Replacement | Medium | Todo | — | |
 | 17 | Permutation in String | Medium | Todo | — | |
 | 18 | Minimum Window Substring | Hard | Todo | — | |

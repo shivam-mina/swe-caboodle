@@ -19,4 +19,17 @@ class P004_GroupAnagramsTest {
         assertEquals(List.of(List.of("")), solver.groupAnagrams(new String[]{""}));
         assertEquals(List.of(List.of("a")), solver.groupAnagrams(new String[]{"a"}));
     }
+
+    @Test
+    void nullAndEmptyArray() {
+        assertTrue(solver.groupAnagrams(null).isEmpty());
+        assertTrue(solver.groupAnagrams(new String[0]).isEmpty());
+    }
+
+    @Test
+    void duplicateStrings() {
+        var result = solver.groupAnagrams(new String[]{"abc", "abc", "bca"});
+        assertEquals(1, result.size());
+        assertEquals(3, result.get(0).size());
+    }
 }

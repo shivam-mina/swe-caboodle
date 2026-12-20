@@ -39,25 +39,21 @@ Create/update one file per project inside `swe-prep/architecture/`:
 
 ---
 
-## Part B: Hello Interview HLD Track (Single Source Only)
+## Part B: Hello Interview + Verified 2026 Tokyo HLD/LLD Track
 
-**Study Rule (90 min on Saturday):** Spend **25 min** sketching your own design using Hello Interview's Delivery Framework *before* opening their solution, **45 min** comparing bottlenecks and trade-offs, and **20 min** logging only the 3–4 gaps you missed.
+### Step 0 — Framework (First Saturday, 60 min)
+- [ ] **Hello Interview — System Design in a Hurry:** Delivery Framework + Redis / Kafka / Temporal deep dives
 
-### Step 0 — Read Once (First Saturday, 60 min)
-- [ ] **System Design in a Hurry:** Delivery Framework (Requirements -> Core Entities -> API -> High-Level -> Deep Dives)
-- [ ] **Key Technologies Refresh:** Redis, Kafka, Temporal
+### Step 1 — 6 Core Prompts (Directly Mapped to 2025–2026 Tokyo Reports)
+- [ ] **1. Ticketmaster (LLD + HLD)** *(PayPay Feb 2026)* — Entities, DB schema, APIs, concurrent bookings, table indexing, Elasticsearch-to-DB sync
+- [ ] **2. Coupon Generation & Application Service** *(PayPay Sep 2026)* — High-throughput redemption, zero SPOF, per-user limits, idempotency
+- [ ] **3. Payment System / Double-Charge Prevention** *(PayPay 2025–26)* — Idempotency keys, multi-device single-action lock, rate limiting at scale
+- [ ] **4. Distributed Job Scheduler** *(Hello Interview + your Rakuten story)* — DB leader election, fencing tokens, failover
+- [ ] **5. Metrics & Log Monitoring System** *(Hello Interview + your Rakuten story)* — Ingestion, cardinality, retention, alerting
+- [ ] **6. Rate Limiter + Distributed Cache** *(PayPay / SmartNews)* — Cache crash recovery, Redis OOM/eviction, thundering herd
 
-### Step 1 — 6 Core Backend & Platform Breakdowns (1 per weekend)
-- [ ] **1. Rate Limiter** — Token bucket/sliding window, Redis atomicity, multi-node limits
-- [ ] **2. Job Scheduler** — Directly reinforces your stateful scheduler & leader election story
-- [ ] **3. Metrics Monitoring** — Directly reinforces your Prometheus/OTel/Loki observability story
-- [ ] **4. Distributed Cache** — Consistent hashing, hot keys, eviction, thundering herd
-- [ ] **5. Notification System** — Async queues, retries with backoff, rate-limited fan-out
-- [ ] **6. Payment System** *(or Ticketmaster)* — Strong consistency, idempotency keys, double-spend/booking prevention (high-frequency for PayPay, Mercari, Money Forward)
-
-### Step 2 — Applied AI Infra Edge (Your ¥9M–¥11M+ Differentiator)
-- [ ] **Agentic System Design in a Hurry:** Agent Loop & Harness, Context Engineering, Permissions & Recovery
-- [ ] **ChatGPT Breakdown** — Streaming, inference scaling, context/caching trade-offs
+### Step 2 — Applied AI Edge
+- [ ] **Hello Interview — Agentic System Design in a Hurry:** Agent Loop & Harness, Context Engineering, Permissions & Recovery
 
 ---
 
@@ -89,3 +85,30 @@ Create/update one file per project inside `swe-prep/architecture/`:
 - [ ] Observability: Prometheus scraping/cardinality, OpenTelemetry pipelines, Loki log indexing, alert fatigue reduction
 - [ ] Applied AI Infra: FAISS vs. vector DB migration triggers, large API surface tool search, orchestrator routing, token compression evals
 - [ ] Security: OWASP Top 10 fixes you shipped in production
+
+---
+
+## Part D: Verified Tokyo Backend Scenario Playbook (Sunday Rotation)
+
+### 1. PayPay Kafka & Resilience Scenarios (Rehearse Out Loud)
+- [ ] **Order Status Event Stream (`created -> completed -> fulfilled -> cancelled`):**
+  - Does Kafka guarantee global ordering vs. per-partition ordering?
+  - How do you guarantee same-order events hit the same partition (partition key = `order_id`, rebalancing caveats)?
+  - How do you recover from out-of-order delivery (state machine version/sequence check, buffering/DLQ)?
+  - Producer idempotency (`enable.idempotence=true`) vs. consumer idempotency (dedup table / unique constraint)?
+- [ ] **Downstream Latency Isolation (`barcode` + `paymentMethod` + `recommendation`):**
+  - When `recommendation` spikes latency, how do you protect checkout?
+  - **Circuit Breaker** (closed / open / half-open; count vs. time-based) vs. **Feature Flag** (manual kill-switch / degradation) — when to use each?
+  - **Thundering Herd / Cache Crash:** Request coalescing (singleflight), probabilistic early expiration, jittered TTLs, graceful DB fallback.
+- [ ] **Redis & DB Internals:**
+  - High-read / low-write DB-cache sync patterns (cache-aside, write-through, CDC/outbox).
+  - What happens when Redis hits `maxmemory` (`noeviction` vs. `allkeys-lru`, OOM mitigation)?
+  - SQL isolation levels (`READ COMMITTED`, `REPEATABLE READ`, `SERIALIZABLE`), index trade-offs, optimistic vs. pessimistic locking, `PUT` vs. `PATCH`.
+
+### 2. Mercari OA Non-DSA Combo (1 Sunday Block in March)
+- [ ] **SQL Practice:** 10 realistic queries covering `JOIN`s, `GROUP BY`/`HAVING`, window functions (`ROW_NUMBER`, `RANK`), and indexing (`EXPLAIN ANALYZE`).
+- [ ] **HTTP & API Task:** Writing a clean paginated HTTP client request in Java (`HttpClient` + JSON parsing), status codes (409/422/429/503), idempotent methods, TLS/TCP basics.
+
+### 3. SmartNews Domain Knowledge Scope (Reference Only — Don't Read Cover-to-Cover)
+- [ ] **DDIA (Ch. 2, 3, 5–9):** Storage engines (LSM vs. B-Tree), replication lag, partitioning/hot keys, transactions/isolation, distributed consensus/clocks.
+- [ ] **High Performance Browser Networking (Ch. 2–4):** TCP handshake/slow-start, TLS handshake, HTTP/1.1 vs. HTTP/2 multiplexing.

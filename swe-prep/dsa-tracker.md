@@ -25,7 +25,7 @@
 | 13 | Container With Most Water | Medium | Todo | — | |
 | 14 | Best Time to Buy and Sell Stock | Easy | Todo | — | |
 | 15 | Longest Substring Without Repeating Characters | Medium | Recode Due | 2026-12-22 | Session A accepted (`O(N)`); clean up `i <= j` / single-loop `j` in Recode-B |
-| 16 | Longest Repeating Character Replacement | Medium | Todo | — | |
+| 16 | 1004. Max Consecutive Ones III | Medium | Todo | — | Sliding window zero-count <= k (PayPay Feb 2026) |
 | 17 | Permutation in String | Medium | Todo | — | |
 | 18 | Minimum Window Substring | Hard | Todo | — | |
 
@@ -63,7 +63,7 @@
 | 39 | Diameter of Binary Tree | Easy | Todo | — | |
 | 40 | Balanced Binary Tree | Easy | Todo | — | |
 | 41 | Same Tree | Easy | Todo | — | |
-| 42 | Subtree of Another Tree | Easy | Todo | — | |
+| 42 | 124. Binary Tree Maximum Path Sum | Hard | Todo | — | Solve downward-only first, then any-direction DFS (PayPay Feb 2026) |
 | 43 | Lowest Common Ancestor of a BST | Medium | Todo | — | |
 | 44 | Binary Tree Level Order Traversal | Medium | Todo | — | |
 | 45 | Binary Tree Right Side View | Medium | Todo | — | |
@@ -106,6 +106,15 @@
 | 70 | Non-overlapping Intervals | Medium | Todo | — | |
 | 71 | Jump Game | Medium | Todo | — | |
 | 72 | Climbing Stairs | Easy | Todo | — | |
-| 73 | House Robber | Medium | Todo | — | |
+| 73 | 2672. Number of Adjacent Elements With the Same Color | Medium | Todo | — | O(1) incremental neighbor delta update per query (PayPay Japan) |
 | 74 | Coin Change | Medium | Todo | — | |
 | 75 | Word Break | Medium | Todo | — | |
+
+## 9. Verified Tokyo Non-LC Coding & LLD Formats (March Weekends)
+| Format | Source Company | Exact Drill to Run in Java + JUnit | Status |
+| :--- | :--- | :--- | :---: |
+| **Complex Business-Rules OOP (3 Sub-Questions)** | Money Forward (2026) | Build an invoice/billing or discount rule engine with messy edge cases, then extend it across 3 progressive requirements without breaking tests | Todo |
+| **Library LLD + Monitoring Metrics** | PayPay (Sep 2026) | Design a weighted random-generator library with clean interfaces, thread safety, and define the exact Prometheus metrics/alerts you'd ship with it | Todo |
+| **CLI Large-Data Aggregator + Memory Bound** | Woven by Toyota (2025–26) | Parse and group a streaming log/event dataset in O(n) with null/malformed guards, then cap memory with a bounded ring buffer / time window | Todo |
+| **200-Line Buggy Java Code Review** | Indeed / Mercari | Have Antigravity generate a 200-line Spring/Java service with 6–8 hidden concurrency, SQL, null, and HTTP bugs; review it in 30 min | Todo |
+| **Proof-of-Correctness Rule (Every Live DSA)** | PayPay (Sep 2026) | After coding any Medium/Hard, spend 3 min explaining *why* the invariant holds (prepare for 15-min pushback) | Todo |

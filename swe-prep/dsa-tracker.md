@@ -86,7 +86,7 @@
 ## 7. Graphs (11)
 | # | Problem | Difficulty | Status | Recode-B Date | Notes |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| 57 | Number of Islands | Medium | Todo | — | |
+| 57 | Number of Islands | Medium | Attempted | 2026-12-23 | 4-dir DFS; use `'#'` instead of `0` (`'\0'`) and merge helper |
 | 58 | Max Area of Island | Medium | Todo | — | |
 | 59 | Clone Graph | Medium | Todo | — | |
 | 60 | Pacific Atlantic Water Flow | Medium | Todo | — | |

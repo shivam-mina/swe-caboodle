@@ -32,7 +32,7 @@
 ## 3. Stack & Binary Search (10)
 | # | Problem | Difficulty | Status | Recode-B Date | Notes |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| 19 | Valid Parentheses | Easy | Todo | — | Use `ArrayDeque` |
+| 19 | Valid Parentheses | Easy | Recode Due | 2026-12-23 | Session A accepted (`O(N)`); syntax notes logged (`peek`, `push`, `->`), think corner cases first |
 | 20 | Min Stack | Medium | Todo | — | |
 | 21 | Evaluate Reverse Polish Notation | Medium | Todo | — | |
 | 22 | Daily Temperatures | Medium | Todo | — | Monotonic stack |

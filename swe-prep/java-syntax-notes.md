@@ -10,3 +10,7 @@ Skim this for 60 seconds before each Mon/Wed/Thu DSA session.
 | **Map values to List** | `map.forEach((k, v) -> ans.add(v))` | `return new ArrayList<>(map.values());` |
 | **Math functions** | `max(a, b)` | `Math.max(a, b)` / `Math.min(a, b)` |
 | **String vs. Array length** | `s.length` | `s.length()` / `s.isEmpty()` · Array: `arr.length` |
+| **Switch fall-through** | `case '(' : x++;` | `case '(' -> x++;` (arrow syntax never falls through) |
+| **Stack peek method** | `stack.top()` | `stack.peek()` on `ArrayDeque` |
+| **Stack vs. Queue insert** | `stack.add(x)` | `stack.push(x)` (top of stack; `add()` appends to back) |
+| **Empty check & diamond** | `stack.size() > 0 ? false : true` / `new ArrayDeque()` | `return stack.isEmpty();` / `new ArrayDeque<>()` |

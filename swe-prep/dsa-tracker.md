@@ -6,9 +6,9 @@
 ## 1. Arrays & Hashing (9)
 | # | Problem | Difficulty | Status | Recode-B Date | Notes |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| 1 | Contains Duplicate | Easy | Todo | — | |
-| 2 | Valid Anagram | Easy | Todo | — | |
-| 3 | Two Sum | Easy | Todo | — | |
+| 1 | Contains Duplicate | Easy | Attempted | — | Completed 2026-07-26 (synced from Google Sheet) |
+| 2 | Valid Anagram | Easy | Attempted | — | Completed 2026-07-26 (synced from Google Sheet) |
+| 3 | Two Sum | Easy | Attempted | — | Completed 2026-07-26 (synced from Google Sheet) |
 | 4 | Group Anagrams | Medium | Recode Due | 2026-12-22 | Session A accepted (`O(N*K log K)`); practice `computeIfAbsent` + `map.values()` from memory |
 | 5 | Top K Frequent Elements | Medium | Todo | — | |
 | 6 | Encode and Decode Strings | Medium | Todo | — | |

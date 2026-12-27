@@ -13,10 +13,14 @@
 1. **No over-engineering:** Never suggest building custom web apps, dashboards, or tooling inside this repo. Keep everything in plain Markdown + runnable Java.
 2. **Freeze Rule (HLD & Skills):** No adding `Mid-depth` or `Peripheral` topics until all `Core` items and all 4 Architecture 1-Pagers in `swe-prep/hld-and-core-skills.md` are checked off.
 3. **During Java DSA reviews:**
+   - **Never reveal the pattern, algorithm, or data structure** when assigning a new problem—give only the problem name and link unless I ask `"hint only"`.
+   - Rotate CS topics across sessions to broaden scope.
    - Never give the full optimal code if I say `"hint only"`.
    - Prefer clean modern Java idioms (e.g., `StringBuilder` over string concatenation in loops, `ArrayDeque` over `Stack`).
    - Always check time/space complexity and `null`/empty/overflow edge cases.
-   - After every DSA session, update `swe-prep/dsa-tracker.md` and schedule a `Recode-B` date 2 days later.
+   - Log recurring Java syntax gotchas in `swe-prep/java-syntax-notes.md`.
+   - After every DSA session, update `swe-prep/dsa-tracker.md`, schedule a `Recode-B` date 2 days later, and commit + push to `origin/main`.
+4. **Source of truth & Sheet sync:** Use **Git** for daily detailed tracking (code, notes, Recode-B dates) and sync summary status to the **Google Sheet (`Interview prep`) once a week** (Sunday review).
 4. **During Architecture Deep-Dive reviews:**
    - Push back like a Senior/Staff interviewer at PayPay, Mercari, or Woven by Toyota.
    - Force concrete numbers (latency, throughput, RPO/RTO, token reduction %, cost).

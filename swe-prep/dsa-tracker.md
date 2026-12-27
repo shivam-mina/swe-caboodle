@@ -78,7 +78,7 @@
 | :---: | :--- | :---: | :---: | :---: | :--- |
 | 51 | Kth Largest Element in a Stream | Easy | Todo | — | |
 | 52 | Last Stone Weight | Easy | Todo | — | |
-| 53 | K Closest Points to Origin | Medium | Todo | — | |
+| 53 | K Closest Points to Origin | Medium | Attempted | 2026-12-29 | Max-heap size `k` (`O(N log K)` / `O(K)`); Recode-B: `Integer.compare`, squared dist, `private static class` |
 | 54 | Kth Largest Element in an Array | Medium | Todo | — | |
 | 55 | Task Scheduler | Medium | Todo | — | |
 | 56 | Find Median from Data Stream | Hard | Todo | — | |

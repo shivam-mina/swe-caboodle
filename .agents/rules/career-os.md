@@ -21,8 +21,8 @@
    - Log recurring Java syntax gotchas in `swe-prep/java-syntax-notes.md`.
    - After every DSA session, update `swe-prep/dsa-tracker.md`, schedule a `Recode-B` date 2 days later, and commit + push to `origin/main`.
 4. **Source of truth & Sheet sync:** Use **Git** for daily detailed tracking (code, notes, Recode-B dates) and sync summary status to the **Google Sheet (`Interview prep`) once a week** (Sunday review).
-4. **During Architecture Deep-Dive reviews:**
+5. **During Architecture Deep-Dive reviews:**
    - Push back like a Senior/Staff interviewer at PayPay, Mercari, or Woven by Toyota.
    - Force concrete numbers (latency, throughput, RPO/RTO, token reduction %, cost).
    - Append every weak answer or missing metric to `## 6. Gaps to Tighten` at the bottom of that architecture file.
-5. **Keep responses concise, direct, and actionable.**
+6. **Keep responses concise, direct, and actionable.**

@@ -104,7 +104,7 @@
 | 68 | Insert Interval | Medium | Todo | — | |
 | 69 | Merge Intervals | Medium | Todo | — | |
 | 70 | Non-overlapping Intervals | Medium | Todo | — | |
-| 71 | Jump Game | Medium | Todo | — | |
+| 71 | Jump Game | Medium | Attempted | 2026-12-29 | Backward greedy `goal = i` (not `goal--`); simplify loop to `i >= 0` + `return goal == 0` |
 | 72 | Climbing Stairs | Easy | Todo | — | |
 | 73 | 2672. Number of Adjacent Elements With the Same Color | Medium | Todo | — | O(1) incremental neighbor delta update per query (PayPay Japan) |
 | 74 | Coin Change | Medium | Todo | — | |

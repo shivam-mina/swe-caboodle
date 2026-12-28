@@ -18,3 +18,26 @@ Skim this for 60 seconds before each Mon/Wed/Thu DSA session.
 | **PriorityQueue size cap** | `new PriorityQueue<>(k, comp)` assuming max size `k` | `k` is only initial capacity; enforce cap manually with `poll()` when `size() > k` |
 | **Comparator subtraction & sqrt** | `(a, b) -> b - a` / `int d = Math.sqrt(...)` | Use `Integer.compare(b, a)` (no overflow); compare squared `x*x + y*y` directly |
 | **Heap add & type mismatch** | `maxHeap.add(dist, points[i])` / `int[][] point` | `maxHeap.add(new DistObj(dist, points[i]))` with 1D `int[] point` |
+
+## Graph Templates (C++ → Java)
+
+- **Unweighted `0..n-1`** *(C++ `vector<vector<int>>`)*:
+  ```java
+  List<List<Integer>> adj = new ArrayList<>(n);
+  for (int i = 0; i < n; i++) adj.add(new ArrayList<>());
+  adj.get(u).add(v); // add reverse for undirected
+  ```
+- **Weighted `0..n-1`** *(C++ `vector<vector<pair<int,int>>>`)*:
+  ```java
+  List<List<int[]>> adj = new ArrayList<>(n);
+  for (int i = 0; i < n; i++) adj.add(new ArrayList<>());
+  adj.get(u).add(new int[]{v, weight});
+  ```
+- **Arbitrary / String / Sparse nodes** *(C++ `unordered_map<K, vector<V>>`)*:
+  ```java
+  Map<String, List<String>> adj = new HashMap<>();
+  adj.computeIfAbsent(u, k -> new ArrayList<>()).add(v);
+  // Iterate safely: adj.getOrDefault(node, Collections.emptyList())
+  ```
+- **2D Grid:** Skip graph construction—use `DIRS` directly on `grid[r][c]`.
+- **Dense graph (`E ≈ V²`):** Use `boolean[][]` or `int[][]`.

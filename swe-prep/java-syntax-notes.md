@@ -21,6 +21,9 @@ Skim this for 60 seconds before each Mon/Wed/Thu DSA session.
 | **Comparator subtraction & sqrt** | `(a, b) -> b - a` / `int d = Math.sqrt(...)` | Use `Integer.compare(b, a)` (no overflow); compare squared `x*x + y*y` directly |
 | **Heap add & type mismatch** | `maxHeap.add(dist, points[i])` / `int[][] point` | `maxHeap.add(new DistObj(dist, points[i]))` with 1D `int[] point` |
 | **Comparator return type (C++ → Java)** | `return b[0] > a[0];` (`boolean`) | Must return `int` (`<0`, `0`, `>0`): `return Integer.compare(a[0], b[0]);` |
+| **Array size brackets** | `new int[](2)` | `new int[2]` (square brackets, no parens) |
+| **`List<int[]>` vs `List<List<Integer>>`** | `List<List<Integer>> ans` + `ans.add(temp)` | Match element type: `List<int[]> ans = new ArrayList<>();` |
+| **List of `int[]` → `int[][]`** | `ans.toArrays()` | `ans.toArray(new int[0][])` (type token; plain `toArray()` returns `Object[]`) |
 
 ## Graph Templates (C++ → Java)
 

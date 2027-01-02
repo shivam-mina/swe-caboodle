@@ -2,6 +2,8 @@
 
 Skim this for 60 seconds before each Mon/Wed/Thu DSA session.
 
+> **Full one-page reference:** [Java Collections & Syntax Guide](./java-collections-guide.md) (`List`, `Map`, `Set`, `ArrayDeque`, `PriorityQueue`, `TreeMap`/`TreeSet`, Arrays/Strings, Graphs & Grids).
+
 | Gotcha | What I Wrote | Correct Java |
 | :--- | :--- | :--- |
 | **Generics with primitives** | `HashSet<char>` | `Set<Character>` / `List<Integer>` (always use wrapper types) |

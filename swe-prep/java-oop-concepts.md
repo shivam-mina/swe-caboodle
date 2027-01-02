@@ -45,6 +45,7 @@ int y = x;        // unboxing: x.intValue()
 - **Immutability (`final`, `String`, `record`):** `[TODO — String pool, defensive copies, thread safety]`
 - **Pass-by-Value (Object References):** `[TODO — why reassigning a parameter doesn't mutate caller's reference]`
 - **Checked vs. Unchecked Exceptions:** `[TODO]`
+- **`static` vs. Instance Fields:** Never use `static` fields for per-call state inside instance methods (`this.n = ...` mutates class-wide state shared across all objects/threads — not thread-safe). Always use instance fields (`private int n;`) or pass parameters directly.
 - **`Comparable` vs. `Comparator` (+ Lambdas):**
   - **`Comparable<T>`** = natural ordering *inside* the class (`compareTo(other)` — e.g., `String`, `Integer`).
   - **`Comparator<T>`** = external custom ordering (`compare(a, b)`). It's a **`@FunctionalInterface`** (single abstract method), so a lambda `(a, b) -> ...` replaces writing a whole separate class.

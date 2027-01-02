@@ -1,5 +1,7 @@
 # Japanese Study Log (Beginner → JLPT N3)
 
+> **ARCHIVED / DROPPED (2027-01-02):** Decided not to pursue Japanese / JLPT N3 prep. Switched language track to **German** — see [german/german-log.md](../german/german-log.md) (occasional in Jan 2027, active starting Feb 2027).
+
 **Commute Stack:**
 - **Morning Train (25–30 min):** Renshuu / Anki (10–15 new cards/day max) + Bunpro (N5 → N4 → N3).
 - **Evening Train (15–20 min):** *Nihongo con Teppei (for Beginners)* podcast.

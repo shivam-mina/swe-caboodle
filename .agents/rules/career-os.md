@@ -3,9 +3,9 @@
 ## Context
 - **Owner:** Shivam Mina (Backend / Platform / Applied AI Infra SWE, Tokyo).
 - **Hard Deadline #1:** CKA Exam on **2027-01-17** (handled independently during the holidays).
-- **SWE Prep:** Active starting **next week (Dec 21, 2026)** alongside commute Japanese.
+- **SWE Prep:** Active starting **Dec 21, 2026** (primary focus).
 - **Hard Goal #2:** Switch to a **¥7.5M–¥11M+** Tokyo SWE role in H1 2027 (Europe as Option B later).
-- **Hard Goal #3:** **JLPT N3** in 2027 (commute + Sunday reading only).
+- **Hard Goal #3 (Language):** **German** (occasional in Jan 2027; **active starting Feb 2027**). *Japanese / JLPT N3 dropped on 2027-01-02.*
 - **Daily Rhythm:** Home arrival is **20:30 JST**; respect **Low / Normal / High** energy tiers.
 - **Health Floor:** 3 km daily commute walk (1.5 km × 2) + 2–3x/week 15-min home bodyweight circuit or park run.
 

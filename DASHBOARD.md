@@ -1,12 +1,12 @@
 # Career OS 2027 — Dashboard
 
-**Current Phase:** Phase 1 — Holiday CKA (Self-Managed) + Katakana Blitz + SWE Kickoff (Dec 21, 2026)  
-**Next Milestone:** Kick off SWE DSA + Architecture 1-Pager #1 next week → CKA Exam Jan 17, 2027
+**Current Phase:** Phase 1 — Holiday CKA (Self-Managed) + SWE Sprint (Jan 2027) → German Active Feb 2027  
+**Next Milestone:** Pass CKA on Jan 17, 2027 → Launch active German prep in Feb 2027
 
 ## This Week's Non-Negotiables
 - [ ] **CKA:** Complete holiday mock exams & weak-topic labs (self-managed)
-- [ ] **SWE Prep (Starting Next Week):** First 1–2 Java DSA problems + fill `[FILL: ...]` metrics in `01-leader-election-k8s-dr.md`
-- [ ] **Japanese (Commute):** Refresh Katakana (`シ/ツ`, `ソ/ン`) + set up Renshuu/Anki + Bunpro
+- [ ] **SWE Prep:** Java DSA + Recode-B + fill `[FILL: ...]` metrics in `01-leader-election-k8s-dr.md`
+- [ ] **German (Light Jan):** Occasional study only — ramp up actively in **Feb 2027** *(Japanese N3 dropped 2027-01-02)*
 - [ ] **Health Floor:** 3 km commute walk daily (5/5 workdays) + 2x home circuit/park run
 - [ ] **Sunday 10-Min Audit:** Moneytree / PayPay Card check (`< ¥18k/wk` pace) + log `weekly-reviews/`
 
@@ -19,7 +19,7 @@
 | **SWE — Systems** | Rakuten Architecture 1-Pagers Ready | 0 / 4 | 4 by Mid-March |
 | **SWE — HLD** | Classic HLD Prompts Practiced | 0 / 6 | 6 by Apr 15 |
 | **SWE — Funnel** | Active Applications / Interviews | 0 / 0 | Offer ¥7.5M–¥11M+ |
-| **Japanese** | JLPT Track | Hiragana (Katakana refresh) | N5 (Mar) → N4 (Jul) → N3 (Dec) |
+| **German** | Language Track | Occasional (Jan) | Active start **Feb 2027** |
 
 ## Active Blockers / Notes
 - CKA prep is self-managed during the holidays; SWE Prep starts next week (Mon/Wed/Thu DSA + Saturday Architecture 1-Pager).

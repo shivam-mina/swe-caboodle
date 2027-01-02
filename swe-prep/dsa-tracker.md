@@ -12,7 +12,7 @@
 | 4 | Group Anagrams | Medium | Recode Due | 2026-12-22 | Session A accepted (`O(N*K log K)`); practice `computeIfAbsent` + `map.values()` from memory |
 | 5 | Top K Frequent Elements | Medium | Todo | — | |
 | 6 | Encode and Decode Strings | Medium | Todo | — | |
-| 7 | Product of Array Except Self | Medium | Todo | — | 2027-01-02: deduced zero cases + left/right split (recursive TLE); walked through prefix/suffix loops + O(1) extra-space idea — code & submit next session |
+| 7 | Product of Array Except Self | Medium | Attempted | 2027-01-04 | Accepted (`O(N)` / `O(N)` prefix+suffix); Recode-B: `O(1)` extra space (`ans[]` + `rightProd`), don't mutate `nums`, null/empty guard |
 | 8 | Valid Sudoku | Medium | Todo | — | |
 | 9 | Longest Consecutive Sequence | Medium | Todo | — | |
 

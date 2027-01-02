@@ -2,7 +2,7 @@
 
 Skim this for 60 seconds before each Mon/Wed/Thu DSA session.
 
-> **Full one-page reference:** [Java Collections & Syntax Guide](./java-collections-guide.md) (`List`, `Map`, `Set`, `ArrayDeque`, `PriorityQueue`, `TreeMap`/`TreeSet`, Arrays/Strings, Graphs & Grids).
+> **Java reference sheets:** [Collections Guide](./java-collections-guide.md) · [Core & OOP Concepts](./java-oop-concepts.md) · [Spring Boot Notes](./java-spring-boot-notes.md)
 
 | Gotcha | What I Wrote | Correct Java |
 | :--- | :--- | :--- |

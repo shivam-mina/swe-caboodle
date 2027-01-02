@@ -45,4 +45,11 @@ int y = x;        // unboxing: x.intValue()
 - **Immutability (`final`, `String`, `record`):** `[TODO — String pool, defensive copies, thread safety]`
 - **Pass-by-Value (Object References):** `[TODO — why reassigning a parameter doesn't mutate caller's reference]`
 - **Checked vs. Unchecked Exceptions:** `[TODO]`
-- **`Comparable` vs. `Comparator`:** `[TODO]`
+- **`Comparable` vs. `Comparator` (+ Lambdas):**
+  - **`Comparable<T>`** = natural ordering *inside* the class (`compareTo(other)` — e.g., `String`, `Integer`).
+  - **`Comparator<T>`** = external custom ordering (`compare(a, b)`). It's a **`@FunctionalInterface`** (single abstract method), so a lambda `(a, b) -> ...` replaces writing a whole separate class.
+  - **One reliable sorting pattern for LeetCode:**
+    - Arrays (`int[][]`, `String[]`, `Integer[]`): `Arrays.sort(arr, (a, b) -> ...)`
+    - Lists (`List<T>`): `list.sort((a, b) -> ...)`
+    - Compare `int` safely with `Integer.compare(a, b)`; compare `String`/objects with `a.compareTo(b)`; reverse by swapping `(b, a)`.
+    - **Exception:** Primitive 1D arrays (`int[]`, `char[]`) only support natural ascending `Arrays.sort(arr)` (no custom comparator without boxing).

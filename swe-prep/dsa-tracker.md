@@ -67,7 +67,7 @@
 | 43 | Lowest Common Ancestor of a BST | Medium | Todo | — | |
 | 44 | Binary Tree Level Order Traversal | Medium | Todo | — | |
 | 45 | Binary Tree Right Side View | Medium | Todo | — | |
-| 46 | Validate Binary Search Tree | Medium | Todo | — | |
+| 46 | Validate Binary Search Tree | Medium | Recode Due | 2027-01-04 | Previously solved (May 16), checked solution (2027-01-02); `long` bounds handle `Integer.MIN/MAX_VALUE` — Recode-B cold + mention inorder follow-up |
 | 47 | Kth Smallest Element in a BST | Medium | Todo | — | |
 | 48 | Construct Binary Tree from Preorder & Inorder | Medium | Todo | — | |
 | 49 | Implement Trie (Prefix Tree) | Medium | Todo | — | |

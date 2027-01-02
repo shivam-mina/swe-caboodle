@@ -20,6 +20,7 @@ Skim this for 60 seconds before each Mon/Wed/Thu DSA session.
 | **PriorityQueue size cap** | `new PriorityQueue<>(k, comp)` assuming max size `k` | `k` is only initial capacity; enforce cap manually with `poll()` when `size() > k` |
 | **Comparator subtraction & sqrt** | `(a, b) -> b - a` / `int d = Math.sqrt(...)` | Use `Integer.compare(b, a)` (no overflow); compare squared `x*x + y*y` directly |
 | **Heap add & type mismatch** | `maxHeap.add(dist, points[i])` / `int[][] point` | `maxHeap.add(new DistObj(dist, points[i]))` with 1D `int[] point` |
+| **Comparator return type (C++ → Java)** | `return b[0] > a[0];` (`boolean`) | Must return `int` (`<0`, `0`, `>0`): `return Integer.compare(a[0], b[0]);` |
 
 ## Graph Templates (C++ → Java)
 

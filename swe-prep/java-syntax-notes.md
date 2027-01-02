@@ -24,6 +24,7 @@ Skim this for 60 seconds before each Mon/Wed/Thu DSA session.
 | **Array size brackets** | `new int[](2)` | `new int[2]` (square brackets, no parens) |
 | **`List<int[]>` vs `List<List<Integer>>`** | `List<List<Integer>> ans` + `ans.add(temp)` | Match element type: `List<int[]> ans = new ArrayList<>();` |
 | **List of `int[]` → `int[][]`** | `ans.toArrays()` | `ans.toArray(new int[0][])` (type token; plain `toArray()` returns `Object[]`) |
+| **LinkedList traversal pointer** | `new ListNode(head.val, head.next)` | `ListNode temp = head;` (pointer only; no alloc, no NPE on `head == null`) |
 
 ## Graph Templates (C++ → Java)
 

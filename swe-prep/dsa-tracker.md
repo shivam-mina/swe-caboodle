@@ -50,7 +50,7 @@
 | 30 | Merge Two Sorted Lists | Easy | Todo | — | |
 | 31 | Linked List Cycle | Easy | Todo | — | |
 | 32 | Reorder List | Medium | Todo | — | |
-| 33 | Remove Nth Node From End of List | Medium | Todo | — | |
+| 33 | Remove Nth Node From End of List | Medium | Attempted | 2027-01-04 | Solo accepted (`O(N)` 2-pass / `O(1)`); Recode-B: `temp = head` (no copy), null guard, dummy node (collapse 3 branches), and 1-pass `fast`/`slow` follow-up |
 | 34 | Copy List with Random Pointer | Medium | Todo | — | |
 | 35 | Add Two Numbers | Medium | Todo | — | |
 | 36 | LRU Cache | Medium | Todo | — | High-frequency backend classic |

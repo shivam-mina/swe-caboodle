@@ -18,7 +18,7 @@
    - Never give the full optimal code if I say `"hint only"`.
    - Prefer clean modern Java idioms (e.g., `StringBuilder` over string concatenation in loops, `ArrayDeque` over `Stack`).
    - Always check time/space complexity and `null`/empty/overflow edge cases.
-   - Log recurring Java syntax gotchas in `swe-prep/java-syntax-notes.md`.
+   - Log recurring Java syntax gotchas in `swe-prep/java-syntax-notes.md`, Core Java/OOP concepts in `swe-prep/java-oop-concepts.md`, and Spring Boot concepts in `swe-prep/java-spring-boot-notes.md` as they come up.
    - After every DSA session, update `swe-prep/dsa-tracker.md`, schedule a `Recode-B` date 2 days later, and commit + push to `origin/main`.
 4. **Source of truth & Sheet sync:** Use **Git** for daily detailed tracking (code, notes, Recode-B dates) and sync summary status to the **Google Sheet (`Interview prep`) once a week** (Sunday review).
 5. **During Architecture Deep-Dive reviews:**
